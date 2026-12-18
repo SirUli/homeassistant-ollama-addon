@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.46](https://github.com/SirUli/homeassistant-ollama-addon/compare/v2.2.45...v2.2.46) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ollama/ollama to v0.40.24 ([0f397d2](https://github.com/SirUli/homeassistant-ollama-addon/commit/0f397d271a40e08305eb1c7c6975aebba0c040cf))
+
 ## [2.2.45](https://github.com/SirUli/homeassistant-ollama-addon/compare/v2.2.44...v2.2.45) (2026-12-17)
 
 
